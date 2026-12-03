@@ -1,0 +1,34 @@
+# Ambientes virtuais
+.venv/
+venv/
+env/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Dados de treino e teste do notebook de imagens
+data_scientist_avancado/ia_explicavel(XAI)/imagens/
+data_scientist_avancado/ia_explicavel(XAI)/cnn.h5
+
+# Variáveis e configurações locais
+.env
+.env.*
+!.env.example
+.vscode/
+.idea/
+
+# Sistema operacional
+.DS_Store
+Thumbs.db
+
+# Builds e caches
+build/
+dist/
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
