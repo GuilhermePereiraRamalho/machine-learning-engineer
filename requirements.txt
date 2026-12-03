@@ -3,3 +3,8 @@ ipykernel
 tensorflow
 pillow
 scipy
+numpy
+matplotlib
+scikit-learn
+mlxtend
+pandas
