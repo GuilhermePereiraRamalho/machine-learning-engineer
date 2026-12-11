@@ -10,3 +10,4 @@ mlxtend
 pandas
 lime
 eli5
+pyclustertend
