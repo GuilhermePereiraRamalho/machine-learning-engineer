@@ -11,3 +11,4 @@ pandas
 lime
 eli5
 pyclustertend
+sympy
