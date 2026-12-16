@@ -13,3 +13,4 @@ eli5
 pyclustertend
 sympy
 imbalanced-learn
+h2o==3.46.0.12
