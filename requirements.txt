@@ -12,3 +12,4 @@ lime
 eli5
 pyclustertend
 sympy
+imbalanced-learn
